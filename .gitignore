@@ -1,0 +1,25 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+### VS CODE ###
+
+.vscode/
+
+# Compiled class files
+
+*.class
+*.jar
+*.log
+
+# Other File Exlusions
+
+.DS_Store
+*.iml
+
+# Build Folders Exlusion
+
+.idea/
+target/
+bin/
+out/
+build/
+dist/   
